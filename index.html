@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project for midterm exam</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+    <style>
+      body {
+        padding-top: 60px; /* Add this so content doesn't hide behind fixed navbar */
+      }
+      .product-title {
+        max-width: 300px;
+        margin: 0 auto 1rem auto;
+        text-align: center;
+        font-weight: 600;
+        color: #333;
+      }
+      /* BIG space below banner */
+      .banner {
+        margin-bottom: 60px;
+      }
+      /* Small bottom margin so text and images stay close */
+      .brand-title {
+        color: brown;
+        font-weight: bold;
+        font-size: 1.9rem;
+        margin-bottom: 8px; /* small gap */
+      }
+      /* Small top margin so images separate from text above */
+      .top-products-container {
+        margin-top: 0;
+        margin-bottom: 100px; /* BIG gap below images */
+      }
+      /* Our Skincare Products text spacing */
+      .our-products-text {
+        margin-top: 60px;   /* BIG space from images above */
+        margin-bottom: 12px; /* small space before images below */
+        color: brown;
+        font-weight: bold;
+      }
+      /* Optional: container for 4 images below */
+      .skincare-products-container {
+        margin-top: 0;
+        margin-bottom: 100px; /* keep spacing consistent */
+      }
+      .banner img {
+        height:600px;
+        object-fit: cover;
+        width:92%;
+        display: block;
+        margin: 0 auto;
+      }
+      html, body {
+      height: 100%;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    body > *:not(footer) {
+      flex: 1 0 auto; /* main content grows */
+    }
+
+    footer {
+      flex-shrink: 0; /* footer does NOT shrink */
+    }
+  </style>
+</head>
+     <body>
+    <nav class="navbar navbar-expand-lg" style="background-color: palevioletred; position: fixed; top: 0; left: 0; right: 0; z-index: 9999;">
+    <div class="container" style="position: relative; display: flex; align-items: center;">
+
+    <!-- Brand on left -->
+    <a href="#" class="navbar-brand" style="color: #e0e0e0; font-style: italic; font-weight: 700; font-size: 1.6rem; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-decoration: none;">
+      Dyllayla Beauty
+    </a>
+
+    <!-- Hamburger toggler absolute right -->
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+      style="position: absolute; right: 0;"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Centered menu -->
+    <div class="collapse navbar-collapse" id="navbarNav" 
+         style="position: absolute; left: 50%; transform: translateX(-50%);">
+      <ul class="navbar-nav d-flex flex-row gap-4">
+        <li class="nav-item">
+          <a class="nav-link active text-white" href="index.html">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-white" href="products.html">PRODUCTS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-white" href="co">PRODUCTS</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+    <div class="banner">
+      <img
+        src="https://www.shutterstock.com/image-vector/beauty-makeup-banner-template-cosmetic-260nw-2030612576.jpg"
+        alt="Banner"
+      />
+    </div>
+
+    <div class="text-center brand-title">
+      DYLLAYLA'S BEAUTY STORE
+    </div>
+<div class="text-center" style="font-style: italic; color: #8B4513; font-size: 1.2rem; margin-top: 10px; margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto;">
+  Experience the ultimate journey to radiant, healthy skin with our carefully crafted skincare products — designed to nourish, rejuvenate, and reveal your natural beauty every single day.
+</div>
+    <div class="container-fluid my-3 top-products-container">
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <div>
+          <div class="card" style="max-width:400px;">
+            <img
+              src="https://typsybeauty.com/cdn/shop/articles/types_of_skin_care_products.jpg?v=1723619039"
+              class="card-img-top"
+              alt="SKIN1004 Centella Ampoule Set"
+            />
+          </div>
+        </div>
+
+        <div>
+          <div class="card" style="max-width: 400px;">
+            <img
+              src="https://img.freepik.com/free-vector/hand-drawn-beauty-sale-banner-design_23-2149659061.jpg?semt=ais_hybrid&w=740&q=80"
+              class="card-img-top"
+              alt="SKIN1004 Tone Brightening Capsule Ampoule Set"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container my-5">
+  <div 
+    class="d-flex justify-content-center gap-5 flex-wrap"
+    style="
+      background-color: #f0f0f0;  /* light grey background */
+      padding: 30px 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    "
+  >
+
+    <!-- Fast Delivery -->
+    <div style="max-width: 200px;">
+      <img 
+        src="https://cdn2.vectorstock.com/i/1000x1000/74/51/motorbike-courier-line-icon-vector-46257451.jpg"
+        style="width: 80px;" 
+        alt="Fast Delivery"
+      >
+      <p style="font-weight: 600; margin-top: 10px;">Fast Delivery</p>
+    </div>
+
+    <!-- Easy Returns -->
+    <div style="max-width: 200px;">
+      <img 
+        src="https://png.pngtree.com/png-vector/20220727/ourmid/pngtree-simple-line-retail-icon-for-easy-returns-great-for-templates-web-design-and-infographics-vector-png-image_47814954.jpg"
+        style="width: 80px;" 
+        alt="Easy Returns"
+      >
+      <p style="font-weight: 600; margin-top: 10px;">Easy Returns</p>
+    </div>
+
+    <!-- Secure Payments -->
+    <div style="max-width: 200px;">
+      <img 
+        src="https://st4.depositphotos.com/18672748/22452/v/1600/depositphotos_224524468-stock-illustration-secure-payment-icon-trendy-modern.jpg"
+        style="width: 80px;" 
+        alt="Secure Payments"
+      >
+      <p style="font-weight: 600; margin-top: 10px;">Secure Payments</p>
+    </div>
+
+    <!-- Good Services -->
+    <div style="max-width: 200px;">
+      <img 
+        src="https://cdn-icons-png.flaticon.com/512/233/233664.png"
+        style="width: 80px;" 
+        alt="Good Services"
+      >
+      <p style="font-weight: 600; margin-top: 10px;">Good Services</p>
+    </div>
+
+  </div>
+</div>
+<div class="text-center our-products-text">
+      <h2>Our Skincare Products</h2>
+    </div>
+    <div class="container-fluid skincare-products-container">
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrRnyCv0UXh9wceK6VIIRjI_NBpR3Fbzl_rA&s"
+              class="card-img-top"
+              alt="SKIN1004 Hyalu-Cica"
+            />
+          </div>
+          <h5 class="product-title">SKIN1004 CENTELLA HYALU-CICA-SERUM</h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $10.00</p>
+        </div>
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL-HNeGfHGgLanzTzrcHJ_Y6ri-gmhYav8VA&s"
+              class="card-img-top"
+              alt="Anua Rice Glow Milky Toner"
+            />
+          </div>
+          <h5 class="product-title">ANUA RICE 70 GLOW MILKY TONER</h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $9.00</p>
+        </div>
+
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://nihonmart.id/pub/media/catalog/product/cache/8a3fa81d90974d9a7299f2eff309979f/s/a/salicylic_acid_daily_gentle_cleanser-min.jpg"
+              class="card-img-top"
+              alt="CosRX Salycilic Acid Dayly Gentle Cleanser"
+            />
+          </div>
+          <h5 class="product-title">CosRX SALYCYLIC ACID DAYLY GENTLE CLEANSER</h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $7.00</p>
+        </div>
+
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHoLBu-WDqRJxodCctwyjfUcT3NSP5ec--Sg&s"
+              class="card-img-top"
+              alt="Cetapil Moisturizing Cream Dry & Sensitive Skkin"
+            />
+          </div>
+          <h5 class="product-title">CETAPHIL MOISTURIZING CREAM DRY & SENSITIVE SKIN</h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $15.50</p>
+        </div>
+      </div>
+    </div>
+
+<div class="container-fluid skincare-products-container">
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://image.astronauts.cloud/product-images/2024/7/sbzfhdxfn_c44b275c-498b-46e8-bea3-528af92e8c36_900x900.jpg"
+              class="card-img-top"
+              alt="Somethinc Calm Down Skinpair R-Cover Cream"
+            />
+          </div>
+          <h5 class="product-title">SOMETHINC CALM DOWN SKINPAIR R-COVER CREAM</h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $12.00</p>
+        </div>
+
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQgovqHrh-IeXbxE9RdJIpq7QApILBL_CsqA&s"
+              class="card-img-top"
+              alt="SKIN1004 Centella Air-Fit Sunscream Light SPF 30++++"
+            />
+          </div>
+          <h5 class="product-title">SKIN1004 CENTELLA AIR-FIT SUNSCREAM LIGHT SPF30 </h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $7.50</p>
+        </div>
+
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkFTVu-Ejo7HiXftqzPRD7qw1CkiX1LUaYWw&s"
+              class="card-img-top"
+              alt="Y.O.U 12% Acid Intensive Pelling Serum"
+            />
+          </div>
+          <h5 class="product-title">Y.O.U 12% ACID INTENSIVE PEELING SERUM</h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $10.00</p>
+        </div>
+
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1C8qKlGLA77mNsHj29ENgtG_uzaizKJx28w&s"
+              class="card-img-top"
+              alt="CeraVe Skin Renewing Retinol Serum"
+            />
+          </div>
+          <h5 class="product-title">CeraVe SKING RENEWING RETINOL SERUM </h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $11.00</p>
+        </div>
+      </div>
+    </div>
+    <div class="text-center our-products-text">
+      <h2>Best Seller</h2>
+      <p class="card-text">Centella Asiatica per set</p>
+  </div>
+    <div class="container-fluid skincare-products-container">
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://kbeautyworld.com/cdn/shop/files/Skin1004-7-Step-Madagascar-Centella-Soothing-Skin-Care-Set_-K-Beauty-Worldjpg.webp?v=1739811294&width=600"
+              class="card-img-top"
+              alt="SKIN1004 Centella Ampoule Set"
+            />
+          </div>
+          <h5 class="product-title">SKIN1004 Centella Ampoule Sensitive Skin Set</h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $80.00</p>
+        </div>
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://wondershop.sg/media/catalog/product/s/k/skin1004_tone_brightening_set_1_.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=700&width=700&canvas=700:700"
+              class="card-img-top"
+              alt="SKIN1004 Tone Brightening Capsule Ampoule Set"
+            />
+          </div>
+          <h5 class="product-title">SKIN1004 Tone Brightening Capsule Ampoule Set</h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $80.00</p>
+        </div>
+
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://kbeautyworld.com/cdn/shop/files/Skin1004-Madagascar-Centella-Poremizing-Skin-Care-Set-K-Beauty-World.webp?v=1742565590&width=2048"
+              class="card-img-top"
+              alt="SKIN1004 Poremizing Fresh Ampoule Set"
+            />
+          </div>
+          <h5 class="product-title">SKIN1004 Poremizing Fresh Ampoule Set</h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $80.00</p>
+        </div>
+
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://wondershop.sg/media/catalog/product/s/k/skin1004_centella_hyalu-cica_set_1_.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=700&width=700&canvas=700:700"
+              class="card-img-top"
+              alt="SKIN1004 Hyalu-Cica Ampoule Set"
+            />
+          </div>
+          <h5 class="product-title">SKIN1004 Hyalu-Cica Ampoule Set</h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $80.00</p>
+        </div>
+      </div>
+    </div>
+  <div class="text-center our-products-text">
+      <h2>Our Cosmetic Products</h2>
+    </div>
+
+    <div class="container-fluid skincare-products-container">
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <div>
+          <div class="card" style="max-width: 300px;">
+
+            <img
+              src="https://guardianindonesia.co.id/media/catalog/product/3/1/3108642-1.jpg?auto=webp&format=pjpg&width=640&height=800&fit=cover"
+              class="card-img-top"
+              alt="Maybilline Super Stay Vinyl Ink Lipstick"
+            />
+          </div>
+          <h5 class="product-title">MAYBELLINE SUPER STAY VINYL INK LIPSTICK</h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $15.00</p>
+        </div>
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://www.sephora.com/productimages/sku/s2496065-main-zoom.jpg?pb=2023-03-sephora-value-2023&imwidth=175"
+              class="card-img-top"
+              alt="Sephora Collection Colorful Blush 0.12 oz / 3.5 g "
+            />
+          </div>
+          <h5 class="product-title">SEPHORA COLLECTION COLORFUL BLUSH 0.12 oz / 3.5 g </h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $50.00</p>
+        </div>
+
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://static.beautytocare.com/cdn-cgi/image/width=1600,height=1600,f=auto/media/catalog/product//l/-/l-oreal-paris-true-match-foundation-3-d-3-w-golden-beige-30ml_1.jpg"
+              class="card-img-top"
+              alt="L'oreal True Match Foundation"
+            />
+          </div>
+          <h5 class="product-title">L'OREAL TRUE MATCH FOUNDATION </h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $40.00</p>
+        </div>
+
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://i5.walmartimages.com/asr/a9814e44-1223-48cc-88f4-4ebe17969773.f193eb1984e92e6ecc6804bab4d369a4.jpeg"
+              class="card-img-top"
+              alt="Lifter Liner Lip Liner With Hyaluronic Acid"
+            />
+          </div>
+          <h5 class="product-title">LIFTER LINER LIP LINER WITH HYALURONIC ACID</h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $10.00</p>
+        </div>
+            </div>
+            <div class="container-fluid skincare-products-container">
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://www.sephora.com/productimages/sku/s2819944-main-zoom.jpg?imwidth=315"
+              class="card-img-top"
+              alt="Sephora Collection Mega Mix Eyeshadow Palette"
+            />
+          </div>
+          <h5 class="product-title">SEPHORA COLLECTION MEGA MIX EYESHADOW PALETTE</h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $30.50</p>
+        </div>
+
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://fcp.online/wp-content/uploads/2023/12/L-Oreal-Paris-True-Match-Super-Blendable-Makeup-Powder-Caramel-Beige-W7-0-33-oz-Pack-of-2_d1dda158-8fba-457b-aef9-e0241d84706f.99a08f9dc3751beb0b4e7d50989d5f2d.webp"
+              class="card-img-top"
+              alt="L'oreal Paris True Match Super Blendable Powder"
+            />
+          </div>
+          <h5 class="product-title">L'OREAL PARIS TRUE MATCH SUPER BLENDABLE POWDER</h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $30.00</p>
+        </div>
+
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://www.sephora.com/productimages/sku/s1370766-main-zoom.jpg?imwidth=315"
+              class="card-img-top"
+              alt="Sephora Collection Long Lasting Eyeliner"
+            />
+          </div>
+          <h5 class="product-title">SEPHORA COLLECTION LONG LASTING EYE LINER </h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $20.00</p>
+        </div>
+
+        <div>
+          <div class="card" style="max-width: 300px;">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd2DKjO4YXxaylAXm-rV4GLCJiDVVXlEy_5Q&s"
+              class="card-img-top"
+              alt="L'oreal Paris Colour Riche Lip Gloss Rich Brown"
+            />
+          </div>
+          <h5 class="product-title">L'OREAL PARIS COLOUR RICHE LIP GLOSS RICH BROWN</h5>
+          <p class="btn btn-secondary d-inline-block mb-2 text-center" style="pointer-events: none; width: 100%;"> Price: $15.00</p>
+        </div>
+      </div>
+    </div>
+
+<div class="container my-5">
+  <h2 class="text-center mb-4" style="color: #d6336c; font-weight: bold;">
+    Customer Reviews
+  </h2>
+
+  <div class="row justify-content-center g-4">
+
+    <!-- Review 1 -->
+    <div class="col-sm-6 col-lg-4">
+      <div class="card p-4 shadow-sm border-0" style="border-radius: 15px;">
+        <div class="d-flex align-items-center mb-3">
+          <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Customer 1" 
+            style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; margin-right: 15px;">
+          <div>
+            <h5 class="mb-0">Sophia M.</h5>
+            <small class="text-muted">Verified Buyer</small>
+          </div>
+        </div>
+        <p>"The products have transformed my skin. Highly recommend!"</p>
+        <div style="color: #d6336c;">
+          ★★★★★
+        </div>
+      </div>
+    </div>
+
+    <!-- Review 2 -->
+    <div class="col-sm-6 col-lg-4">
+      <div class="card p-4 shadow-sm border-0" style="border-radius: 15px;">
+        <div class="d-flex align-items-center mb-3">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Customer 2" 
+            style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; margin-right: 15px;">
+          <div>
+            <h5 class="mb-0">Olivia K.</h5>
+            <small class="text-muted">Verified Buyer</small>
+          </div>
+        </div>
+        <p>"Love the fast delivery and friendly customer service."</p>
+        <div style="color: #d6336c;">
+          ★★★★☆
+        </div>
+      </div>
+    </div>
+
+    <!-- Review 3 -->
+    <div class="col-sm-6 col-lg-4">
+      <div class="card p-4 shadow-sm border-0" style="border-radius: 15px;">
+        <div class="d-flex align-items-center mb-3">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Customer 3" 
+            style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; margin-right: 15px;">
+          <div>
+            <h5 class="mb-0">Isabella R.</h5>
+            <small class="text-muted">Verified Buyer</small>
+          </div>
+        </div>
+        <p>"Secure payments made shopping stress-free. Great products!"</p>
+        <div style="color: #d6336c;">
+          ★★★★★
+        </div>
+      </div>
+    </div>
+
+    <!-- Review 4 -->
+    <div class="col-sm-6 col-lg-4">
+      <div class="card p-4 shadow-sm border-0" style="border-radius: 15px;">
+        <div class="d-flex align-items-center mb-3">
+          <img src="https://randomuser.me/api/portraits/women/50.jpg" alt="Customer 4" 
+            style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; margin-right: 15px;">
+          <div>
+            <h5 class="mb-0">Mia S.</h5>
+            <small class="text-muted">Verified Buyer</small>
+          </div>
+        </div>
+        <p>"Excellent service and quality products. Will buy again."</p>
+        <div style="color: #d6336c;">
+          ★★★★☆
+        </div>
+      </div>
+    </div>
+
+    <!-- Review 5 -->
+    <div class="col-sm-6 col-lg-4">
+      <div class="card p-4 shadow-sm border-0" style="border-radius: 15px;">
+        <div class="d-flex align-items-center mb-3">
+          <img src="https://randomuser.me/api/portraits/women/42.jpg" alt="Customer 5" 
+            style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; margin-right: 15px;">
+          <div>
+            <h5 class="mb-0">Amelia W.</h5>
+            <small class="text-muted">Verified Buyer</small>
+          </div>
+        </div>
+        <p>"My skin feels amazing thanks to these products!"</p>
+        <div style="color: #d6336c;">
+          ★★★★★
+        </div>
+      </div>
+    </div>
+
+    <!-- Review 6 -->
+    <div class="col-sm-6 col-lg-4">
+      <div class="card p-4 shadow-sm border-0" style="border-radius: 15px;">
+        <div class="d-flex align-items-center mb-3">
+          <img src="https://randomuser.me/api/portraits/women/35.jpg" alt="Customer 6" 
+            style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; margin-right: 15px;">
+          <div>
+            <h5 class="mb-0">Charlotte B.</h5>
+            <small class="text-muted">Verified Buyer</small>
+          </div>
+        </div>
+        <p>"Great products and wonderful customer support."</p>
+        <div style="color: #d6336c;">
+          ★★★★☆
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+   <footer style="background-color: #ffe6f0; padding: 50px 20px; text-align: center; border-top: 2px solid #ff66b2; margin-top: 60px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+  <div style="max-width: 900px; margin: 0 auto;">
+
+    <h3 style="color: #d6336c; font-weight: 700; margin-bottom: 15px;">DYLLAYLA'S BEAUTY CARE</h3>
+    <p style="color: #7a2a4d; font-size: 1rem; margin-bottom: 30px;">
+      Nourish your skin, embrace your beauty. © 2025 All rights reserved.
+    </p>
+
+    <!-- Newsletter signup -->
+    <form style="margin-bottom: 30px;">
+      <input
+        type="email"
+        placeholder="Subscribe to our newsletter"
+        style="padding: 10px 15px; border: 2px solid #d6336c; border-radius: 25px 0 0 25px; width: 250px; max-width: 80%; outline: none;"
+        required
+      />
+      <button
+        type="submit"
+        style="padding: 10px 20px; background-color: #d6336c; border: none; color: white; font-weight: 600; border-radius: 0 25px 25px 0; cursor: pointer; transition: background-color 0.3s ease;"
+        onmouseover="this.style.backgroundColor='#ff66b2'"
+        onmouseout="this.style.backgroundColor='#d6336c'"
+      >
+        Subscribe
+      </button>
+    </form>
+
+  <!-- Social icons (emoji) with hover effect -->
+    <div style="margin-bottom: 20px;">
+      <a href="#" style="text-decoration: none; color: #d6336c; font-size: 28px; margin: 0 12px; transition: transform 0.3s ease;" 
+         onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'">&#128151;</a>
+      <a href="#" style="text-decoration: none; color: #d6336c; font-size: 28px; margin: 0 12px; transition: transform 0.3s ease;" 
+         onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'">&#128247;</a>
+      <a href="#" style="text-decoration: none; color: #d6336c; font-size: 28px; margin: 0 12px; transition: transform 0.3s ease;" 
+         onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'">&#128100;</a>
+      <a href="#" style="text-decoration: none; color: #d6336c; font-size: 28px; margin: 0 12px; transition: transform 0.3s ease;" 
+         onmouseover="this.style.transform='scale(1.2)'" onmouseout="this.style.transform='scale(1)'">&#9993;</a>
+    </div>
+
+    <small style="color: #a34b7a;">Made with ❤️ for your skin’s happiness</small>
+  </div>
+</footer>
+
+</body>
+</html>
+</div>
+</div>
+</body>
+</html>
